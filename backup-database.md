@@ -6,6 +6,6 @@ docker compose -f /opt/simplelogin/docker-compose.yaml exec postgres \
 ```
 
 - `-F c` is _custom format_ compressed
-- `-b` is _including blobs`
-- `-v` is _verbose`
+- `-b` is _including blobs
+- `-v` is _verbose
 - `-f`is the _backup file name_
