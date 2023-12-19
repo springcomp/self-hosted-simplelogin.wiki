@@ -1,3 +1,8 @@
+The Postgres database can be restored using the following commands.
+
+First, wipe and re-create an empty database from _template0_.
+Then restore the dump.
+
 
 ```sh
 docker compose -f /opt/simplelogin/docker-compose.yaml exec postgres \
