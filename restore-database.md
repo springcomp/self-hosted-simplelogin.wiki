@@ -8,6 +8,7 @@ To safely restore the database, the application must be stopped:
 docker compose -f /opt/simplelogin/docker-compose.yaml stop email
 docker compose -f /opt/simplelogin/docker-compose.yaml stop app
 docker compose -f /opt/simplelogin/docker-compose.yaml stop job-runner
+docker compose -f /opt/simplelogin/docker-compose.yaml stop postfix
 ```
 
 ## Restore the database
