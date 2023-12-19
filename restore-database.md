@@ -12,13 +12,17 @@ docker compose -f /opt/simplelogin/docker-compose.yaml stop job-runner
 
 ## Restore the database
 
-First, wipe and re-create an empty database from _template0_.
+First, wipe and re-create an empty database from _template1_.
 Then restore the dump.
 
 
 ```sh
 docker compose -f /opt/simplelogin/docker-compose.yaml exec postgres \
-  psql -U user
+  psql -U user postgres
+> DROP DATABASE simplelogin;
+> CREATE DATABASE simplelogin TEMPLATE template1;
+> \q
+
 docker compose -f /opt/simplelogin/docker-compose.yaml exec postgres \
   pg_restore -U user
 ```
