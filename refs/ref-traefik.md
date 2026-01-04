@@ -6,7 +6,7 @@ Traefik handles certificate requests and renewals from [LetsEncrypt](https://let
 
 ```mermaid
 erDiagram
-  LetsEncrypt }o--|| traefik : "Requests Certs" 
+  LetsEncrypt }o--|| traefik : "Requests Certs"
   traefik ||--o{ ACME : "Writes JSON"
   cert-exporter ||--o{ ACME : "Reads JSON"
   cert-exporter ||--o{ CERTS : "Exports PEM"
