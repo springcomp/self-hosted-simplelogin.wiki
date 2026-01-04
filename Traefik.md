@@ -25,4 +25,4 @@ Postfix can't read/use this format, therefore we need `cert-exporter` to read th
 The `traefik-acme` volume is shared between the `traefik` container (write/read) and the `cert-exporter` container (read / watch).
 The `certs` volume is shared between `cert-exporter` (write) and the `postfix` container (read).
 
-Bonus: every time traefik-certificate-exporter exported new certificates, it restarts postfix container, because postfix (binary) reads certificates only once at startup. After renewal, it needs to be restarted to pick up and use the new ones.
+Every time `cert-exporter` updates the certificates, it restarts the `postfix` container, because Postfix reads certificates only once at startup. After renewal, it needs to be restarted to pick up and use the new ones.
