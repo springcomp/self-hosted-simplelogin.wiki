@@ -45,7 +45,7 @@ _mta-sts.mydomain.com. 3600 IN TXT "v=STSv1; id=1689416399"
 
 ## MTA-STS policy
 
-The MTA-STS policy is served by [Traefik](../refs/ref-traefik) using a static response at
+The MTA-STS policy is served by [Traefik](./ref-traefik) using a static response at
 
 > <https://mta-sts.mydomain.com/.well-known/mta-sts.txt>
 
