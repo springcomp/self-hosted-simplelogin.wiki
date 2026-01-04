@@ -11,7 +11,7 @@ erDiagram
   cert-exporter ||--o{ ACME : "Reads JSON"
   cert-exporter ||--o{ CERTS : "Exports PEM"
   CERTS }o--|| postfix : Uses
-  traefik-certs ||--o{ postfix : "Restarts Container"
+  cert-exporter ||--o{ postfix : "Restarts Container"
 
   style ACME fill:#f9f,stroke:#333,stroke-width:4px
   style CERTS fill:#f9f,stroke:#333,stroke-width:4px
