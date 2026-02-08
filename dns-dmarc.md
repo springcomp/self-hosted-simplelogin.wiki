@@ -6,7 +6,7 @@ From Wikipedia <https://en.wikipedia.org/wiki/DMARC>
 
 Setting up DMARC is also recommended.
 
-## DNS Configuration
+## DNS configuration
 
 Create a **TXT record** for `_dmarc.mydomain.com.` with the following value
 

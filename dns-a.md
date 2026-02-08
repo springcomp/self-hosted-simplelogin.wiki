@@ -1,4 +1,4 @@
-## DNS Configuration
+## DNS configuration
 
 Create an **A record** that points `app.mydomain.com.` to your server IP.
 To verify, the following command:

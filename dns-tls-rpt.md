@@ -4,7 +4,7 @@
 
 Configuring MTA-STS in `mode: testing` as shown in the previous section gives you time to review failures from some SMTP senders.
 
-## DNS Configuration
+## DNS configuration
 
 Create a **TXT record** for `_smtp._tls.mydomain.com.` with the following value:
 

@@ -6,7 +6,7 @@ From Wikipedia <https://en.wikipedia.org/wiki/DNS_Certification_Authority_Author
 
 [Certificate Authority Authorization](https://letsencrypt.org/docs/caa/) is a step you can take to restrict the list of certificate authorities that are allowed to issue certificates for your domains.
 
-## DNS Configuration
+## DNS configuration
 
 Use [SSLMate’s CAA Record Generator](https://sslmate.com/caa/) to create a **CAA record** with the following configuration:
 

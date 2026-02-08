@@ -1,4 +1,4 @@
-## DNS Conviguration
+## DNS configuration
 
 Create a **MX record** that points `mydomain.com.` to `app.mydomain.com.` with priority 10.
 
