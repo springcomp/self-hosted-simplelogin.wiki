@@ -1,4 +1,4 @@
-This is the reference documentation for Self Hosted Simplelogin.
+## Reference Documentation
 
 - [DNS Configuration](./DNS-Configuration)
   - [A](./dns-a)
@@ -10,3 +10,11 @@ This is the reference documentation for Self Hosted Simplelogin.
   - [PTR](./dns-ptr)
   - [SPF](./dns-spf)
   - [TLS-RPT](./dns-tls-rpt)
+
+- [PostgreSQL](./PostgreSQL)
+  - [Backup](./backup-database)
+  - [Restore](./restore-database)
+
+- [References](./References)
+  - [Postfix](./ref-postfix)
+  - [Traefik](./ref-traefik)
