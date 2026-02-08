@@ -1,4 +1,4 @@
-- [DNS](./DNS)
+- [DNS Configuration](./DNS-Configuration)
   - [A](./dns-a)
   - [CAA](./dns-caa)
   - [DMARC](./dns-dmarc)
