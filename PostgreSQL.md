@@ -1,6 +1,6 @@
 ## Overview
 
-Self Hosted SimpleLogin runs a Postgresql database.
+Self-Hosted SimpleLogin runs a Postgresql database.
 
 **Warning**: previous versions of this repository ran version `12.1`.
 You can safely update the version of the container to `12.22`.

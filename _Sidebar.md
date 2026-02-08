@@ -1,3 +1,5 @@
 - [DNS Configuration](./DNS-Configuration)
+- [Docker](./Docker)
 - [How-To](./How-To)
-- [PostgreSQL](./PostgreSQL.md)
+- [PostgreSQL](./PostgreSQL)
+- [Upgrading](./Upgrading)

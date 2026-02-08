@@ -1,6 +1,6 @@
 ## Overview
 
-Self Hosted SimpleLogin runs on Docker.
+Self-Hosted SimpleLogin runs on Docker.
 
 ### Dependencies
 
