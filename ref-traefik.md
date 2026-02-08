@@ -2,6 +2,16 @@ This project uses [Traefik](https://doc.traefik.io/traefik/) as its reverse-prox
 
 Traefik handles certificate requests and renewals from [LetsEncrypt](https://letsencrypt.org/) and routes network traffic to the appropriate service.
 
+### HSTS
+
+From Wikipedia <https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security>
+
+> HTTP Strict Transport Security (HSTS) is a policy mechanism that helps to protect websites against man-in-the-middle attacks such as protocol downgrade attacks and cookie hijacking.
+
+HTTP Strict Transport Security is an extra step you can take to protect your web app from certain man-in-the-middle attacks. It does this by specifying an amount of time (usually a really long one) for which you should only accept HTTPS connections, not HTTP ones.
+
+This repository already enables HSTS, thanks to the traefik configuration for the simplelogin container
+
 ## Certificate requests and renewals
 
 ```mermaid
