@@ -97,7 +97,7 @@ Perform the following steps to upgrade:
     restart: unless-stopped
 ```
 
-- Start `sl-db` with version `18.1`: this will create an empty database. (`docker compose up -d postgres`)
+- Start `sl-db` with version `18.1`: this will create an empty database with data file in the `./db/18/docker/` subfolder. (`docker compose up -d postgres`)
 - Move the backup file to the new database folder. (`cp ./db_pre_update/simplelogin.backup ./db/`)
 - Restore the database (from the container `pg_restore -U user -F c --dbname simplelogin /var/lib/postgresql/simplelogin.backup`)
 - Stop `postgres` (`docker compose down`)
