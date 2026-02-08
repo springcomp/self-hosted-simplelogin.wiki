@@ -4,7 +4,7 @@ You will need to setup the following DNS records:
 
 - [**A**](./dns-a): Maps your domain to your server's IPv4 address.
 - **AAAA**: Maps your domain to your server's IPv6 address.
-- [**MX**](./dns-mx): Directs incoming emails to your mail server.
+- [**MX**](./dns-mx): Directs incoming emails to your mail server (Supports [wildcard subdomains](./dns-wildcard-subdomains)).
 - [**PTR**](./dns-ptr): Maps your server's IP address back to your domain name.
 
 Set up mandatory security policies:

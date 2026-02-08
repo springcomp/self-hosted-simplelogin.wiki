@@ -13,3 +13,5 @@ should return:
 ```dns
 mydomain.com. 3600 IN MX 10 app.mydomain.com.
 ```
+
+**Note**: wildcard `*` subdomains are also supported, subject to capabilities of your DNS provider. Refer to the [reference documentation](./dns-wildcard-subdomains) for more details.
