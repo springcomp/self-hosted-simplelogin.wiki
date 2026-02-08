@@ -27,4 +27,4 @@ docker compose -f /opt/simplelogin/docker-compose.yaml exec postgres \
 docker compose -f /opt/simplelogin/docker-compose.yaml exec postgres \
   pg_restore -U user -F c --dbname simplelogin /var/lib/postgresql/data/simplelogin.backup
 ```
-
+- `-F c` is _custom data_ compressed.
