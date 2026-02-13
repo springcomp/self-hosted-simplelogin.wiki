@@ -61,9 +61,9 @@ should return the above value.
 
 ### Custom domains
 
-If you use custom domains registered to simplelogin, you need to enabling signing outgoing emails from those domains in their DNS Zones.
+If you use custom domains registered to simplelogin, you need to enable signing outgoing emails from those domains in their DNS Zones.
 
-Create a **CNAME record** that points `_dkim.domainkey` to `_dkim.domainkey.mydomain.com`.
+Create a **CNAME record** that points `dkim._domainkey.customdomain.tld` to `dkim._domainkey.mydomain.com`.
 
 ## Signing outgoing emails
 
