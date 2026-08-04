@@ -36,7 +36,8 @@ In-place upgrade refers to the fact that you will upgrade the stack from the pre
 
 This is the easiest upgrade path as you only need to change the docker-compose and setup files. If you cloned this repository, you most likely need to use `git pull` to upgrade to the latest version.
 
-**Prerequisites**: make sure you are running a recent version of SimpleLogin. This section assumes you are running `app-ci:v4.70.0`.
+**Prerequisites**: make sure you are running a recent version of SimpleLogin. This section assumes you are running the latest supported upstream version, as shown
+at the top of the landing page for thi repository.
 
 1. Stop the stack using `. ./down.sh`.
 1. Upgrade to the latest version of the files.

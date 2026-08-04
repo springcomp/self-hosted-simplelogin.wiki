@@ -2,7 +2,11 @@
 
 In this page:
 
-- Upgrading from `3.4.0` to `v4.70.0`
+- Upgrading from `3.4.0`.
+
+**Upstream**: the latest supported upstream version
+is shown at the top of the landing page for this
+repository.
 
 ## Upgrading from 3.4.0
 
@@ -44,7 +48,7 @@ to the latest stable version. Change the `SL_IMAGE` and `SL_VERSION`
 variables from the `.env` file:
 
 ```env
-SL_VERSION=v4.70.0
+SL_VERSION=v4.81.6
 SL_IMAGE=app-ci
 ```
 
